@@ -1,6 +1,6 @@
 ###Objective
 
-Restzus is a app to make you sleep easy and wake up comfortably 
+Restz is a app to make you sleep easy and wake up comfortably 
 
 PerfectRest uses machine learning to recommend the best sound to match your sleeping style to make you fall asleep,  and wake you up comfortably.
 
@@ -10,7 +10,7 @@ People who have want to sleep better, increase productivity with a perfect sleep
 
 ###Experience
 
-PerfectRest provide a set of high quality sound and picture to make user fall asleep easier.  The interface is super simple and clean.  User should be able to put few steps to setup their sleep sound and the system will learn and setup the wake up time behind the scene.
+Restz provide a set of high quality sound and picture to make user fall asleep easier.  The interface is super simple and clean.  User should be able to put few steps to setup their sleep sound and the system will learn and setup the wake up time behind the scene.
 
 ###Technical
 
